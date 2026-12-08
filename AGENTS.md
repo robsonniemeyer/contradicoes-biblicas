@@ -1,4 +1,4 @@
-# Diretrizes Metodológicas e Editoriais (`AGENTS.md`)
+# Diretrizes Metodológicas e Editoriais
 
 Este documento define o método, os critérios de rigor factual e filológico, o tom editorial e os padrões de formatação para a manutenção e expansão do arquivo `README.md`. Qualquer colaborador humano ou agente de IA deve seguir estritamente estas diretrizes para garantir que o projeto permaneça metodologicamente irrepreensível, verificável e reprodutível.
 
