@@ -1,6 +1,6 @@
 [← Voltar para o README.md](./README.md)
 
-# Interpolações Tardias Comprovadas por Manuscritos (`INTERPOLACOES.md`)
+# Interpolações Tardias Comprovadas por Manuscritos
 
 ## Introdução
 
