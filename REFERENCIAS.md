@@ -1,6 +1,6 @@
 [← Voltar para o README.md](./README.md)
 
-# Referências e Aprofundamento (`REFERENCIAS.md`)
+# Referências e Aprofundamento
 
 ## Introdução
 
