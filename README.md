@@ -13,8 +13,8 @@ O que se observa na leitura atenta das escrituras — tanto no **Antigo Testamen
 * [2. Contradições Narrativas](#2-contradições-narrativas)
 * [3. Contradições Lógicas e Teológicas](#3-contradições-lógicas-e-teológicas)
 * [Conclusão](#conclusão)
-* [Documento Complementar: Interpolações Tardias (`INTERPOLACOES.md`)](./INTERPOLACOES.md)
-* [Referências e Aprofundamento (`REFERENCIAS.md`)](./REFERENCIAS.md)
+* [Documento Complementar: Interpolações Tardias](./INTERPOLACOES.md)
+* [Referências e Aprofundamento](./REFERENCIAS.md)
 
 ---
 
