@@ -1,4 +1,4 @@
-# Contradições Textuais e Lógicas na Bíblia (`contradicoes-biblicas`)
+# Contradições Textuais e Lógicas na Bíblia
 
 ## Introdução
 
