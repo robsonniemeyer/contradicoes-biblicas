@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: Contradições Bíblicas
+  structure:
+    - type: space
+      key: contradicoes-biblicas
+      title: Contradições Bíblicas
+      path: contradicoes-biblicas
+      default: true
+      content:
+        directory: /
